@@ -5,13 +5,13 @@
   "stars": 14,
   "releases": 28,
   "followers": 11,
-  "contributions": 602,
-  "prsMerged": 164,
+  "contributions": 612,
+  "prsMerged": 167,
   "prsUpstream": 10,
   "languages": [
     {
       "name": "Python",
-      "share": 69
+      "share": 70
     },
     {
       "name": "Dart",
@@ -19,7 +19,7 @@
     },
     {
       "name": "Shell",
-      "share": 8
+      "share": 7
     }
   ]
 }
