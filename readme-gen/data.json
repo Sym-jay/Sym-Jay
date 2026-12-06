@@ -3,19 +3,19 @@
   "repos": 15,
   "contributedTo": 4,
   "stars": 14,
-  "releases": 28,
+  "releases": 29,
   "followers": 11,
-  "contributions": 623,
-  "prsMerged": 170,
+  "contributions": 637,
+  "prsMerged": 175,
   "prsUpstream": 10,
   "languages": [
     {
       "name": "Python",
-      "share": 69
+      "share": 66
     },
     {
       "name": "Dart",
-      "share": 17
+      "share": 21
     },
     {
       "name": "Shell",
