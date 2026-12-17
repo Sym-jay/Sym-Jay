@@ -5,8 +5,8 @@
   "stars": 14,
   "releases": 30,
   "followers": 11,
-  "contributions": 676,
-  "prsMerged": 189,
+  "contributions": 690,
+  "prsMerged": 191,
   "prsUpstream": 10,
   "languages": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "Dart",
-      "share": 23
+      "share": 24
     },
     {
       "name": "Shell",
